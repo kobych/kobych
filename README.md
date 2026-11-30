@@ -14,7 +14,7 @@ I'm currently **open to Android Developer opportunities**.
 
 ## 🛠 Android Stack
 
-**Kotlin · Jetpack Compose · MVVM · Coroutines & Flow · Room · Retrofit · Hilt · DataStore · Navigation · JUnit · MockK · Gradle**
+**Kotlin · Java · Jetpack Compose · MVVM · Coroutines & Flow · Room · Retrofit · Hilt · DataStore · Navigation · JUnit · MockK · Gradle**
 
 ## 📱 Featured Project — Sanitly
 
